@@ -3,7 +3,7 @@ Lena Syers
 This is my final project for EW200
 My game involves a sliding background screen with a shadow warrior who jumps over spikes on an up keypress.
 
-Total: 36 points
+Total: 42 points
 
 # Keyboard King: Incorporate key press events in the game play (2)
 Jump on up-key
@@ -19,6 +19,12 @@ Game Over screen
 
 # Muzak: Play continuous background music during the game (2)
 I got my favorite anime music from Chainsaw Man. It just loops over and over again.
+
+# Points-R-Us: Track player score (2)
+You can see the current score in that life on the top right of the screen
+
+# Over Achiever: Track high score between game plays (4)
+Tracks high score in yellow on top right under your score
 
 # Offset camera (4):
 When Shadow Warrior jumps, the camera shifts up and down with your character to make the game look less static. This got really complicated when it came to collisions and gravity because the rects keeps changing location based on the camera’s offset. 
