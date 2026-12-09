@@ -1,3 +1,4 @@
+<img width="574" height="382" alt="front page" src="https://github.com/user-attachments/assets/604a2caa-7354-411b-a284-33f51847c37d" />
 # Shadow-Warrior-Game
 Lena Syers
 This is my final project for EW200
