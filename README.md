@@ -1,11 +1,9 @@
 <img width="574" height="382" alt="front page" src="https://github.com/user-attachments/assets/604a2caa-7354-411b-a284-33f51847c37d" />
 
 # Shadow-Warrior-Game
-Lena Syers
 This is my final project for EW200
-My game involves a sliding background screen with a shadow warrior who jumps over spikes on an up keypress.
 
-Total: 42 points
+My game involves a sliding background screen with a shadow warrior who jumps over spikes on an up keypress. Total: 42 points
 
 # Keyboard King: Incorporate key press events in the game play (2)
 Jump on up-key
